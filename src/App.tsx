@@ -61,7 +61,7 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen flex flex-col font-sans selection:bg-black selection:text-white">
+    <div className="min-h-screen flex flex-col font-sans selection:bg-black selection:text-white overflow-x-hidden">
       {/* Header */}
       <header 
         id="header"
@@ -75,7 +75,7 @@ export default function App() {
               id="logo-img"
               src={LOGO_URL} 
               alt="Minel Logo" 
-              className={`transition-all duration-500 object-contain ${scrolled ? 'h-10 w-10' : 'h-16 w-16'}`}
+              className={`transition-all duration-500 object-contain ${scrolled ? 'h-8 w-8 md:h-10 md:w-10' : 'h-12 w-12 md:h-16 md:w-16'}`}
             />
             <div className="flex flex-col">
               <span id="brand-name" className="text-xl font-black tracking-tighter leading-none">MINEL</span>
@@ -152,7 +152,7 @@ export default function App() {
               <div className="inline-flex items-center gap-2 px-3 py-1 bg-black text-white text-[10px] tracking-[0.2em] font-bold uppercase mb-6 rounded-full">
                 <Truck size={12} /> Dowozimy do Twojego salonu
               </div>
-              <h1 id="hero-title" className="text-5xl md:text-7xl font-black tracking-tighter leading-[1.1] mb-8">
+              <h1 id="hero-title" className="text-4xl md:text-7xl font-black tracking-tighter leading-[1.1] mb-8">
                 PROFESJONALNA <br /> PIELĘGNACJA.
               </h1>
               <p className="text-lg text-zinc-600 max-w-md mb-10 leading-relaxed">
@@ -469,7 +469,7 @@ export default function App() {
               initial={{ scale: 0.9, opacity: 0 }}
               whileInView={{ scale: 1, opacity: 1 }}
               viewport={{ once: true }}
-              className="text-5xl md:text-8xl font-black leading-tight tracking-tighter text-white uppercase drop-shadow-2xl"
+              className="text-4xl md:text-8xl font-black leading-tight tracking-tighter text-white uppercase drop-shadow-2xl break-words"
             >
               PROFESJONALNY <br /> WORKFLOW.
             </motion.h2>
@@ -477,14 +477,14 @@ export default function App() {
               <a 
                 id="contact-cta-btn"
                 href="tel:665780054" 
-                className="inline-flex items-center gap-4 px-10 py-6 bg-white text-black text-base font-black tracking-[0.2em] uppercase rounded-full hover:scale-105 transition-all"
+                className="inline-flex items-center gap-4 px-8 md:px-10 py-5 md:py-6 bg-white text-black text-sm md:text-base font-black tracking-[0.2em] uppercase rounded-full hover:scale-105 transition-all"
               >
                 SKONTAKTUJ SIĘ TERAZ <ArrowRight size={24} />
               </a>
             </div>
           </div>
-          <div className="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
-            <div className="text-[20rem] font-black flex gap-20 animate-[marquee_20s_linear_infinite] whitespace-nowrap text-zinc-400">
+          <div className="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none select-none">
+            <div className="text-[10rem] md:text-[20rem] font-black flex gap-20 animate-[marquee_20s_linear_infinite] whitespace-nowrap text-zinc-400">
               MINEL MINEL MINEL MINEL MINEL MINEL MINEL MINEL MINEL MINEL MINEL
             </div>
           </div>
